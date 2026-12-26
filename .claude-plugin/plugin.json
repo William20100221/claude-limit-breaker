@@ -1,0 +1,6 @@
+{
+  "name": "limit-breaker",
+  "version": "0.1.0",
+  "author": { "name": "william20100221" },
+  "description": "Work within AI limits instead of hitting them: shrink and split big files, pack many files into a few, cut token use, and hand long chats over to fresh ones."
+}
