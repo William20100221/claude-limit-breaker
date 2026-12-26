@@ -1,0 +1,12 @@
+{
+  "name": "limit-breaker-marketplace",
+  "owner": { "name": "william20100221" },
+  "description": "Tools for working within AI upload, usage and context limits.",
+  "plugins": [
+    {
+      "name": "limit-breaker",
+      "source": "./",
+      "description": "Shrink, split, pack, budget and hand off: fit your work within AI limits."
+    }
+  ]
+}
